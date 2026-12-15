@@ -1,0 +1,9 @@
+{
+    "model_type": "Ridge Regression Time-Series",
+    "training_timestamp": 1786166176.7041621,
+    "training_date": "2026-08-08 10:46:16",
+    "training_samples_count": 7280,
+    "validation_mae": 114.75,
+    "validation_r2": 0.1063,
+    "dataset_source": "MarketCache DB Records"
+}
